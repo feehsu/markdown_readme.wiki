@@ -1,7 +1,3 @@
-Markdown
-=========
-
-
 - [Summary](https://github.com/fefong/markdown_readme#getting-started-with-markdown)
 - [Titles](https://github.com/fefong/markdown_readme#titles)
 - [Paragraph](https://github.com/fefong/markdown_readme#paragraph)
